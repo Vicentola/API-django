@@ -19,7 +19,7 @@ API REST desenvolvida em Django que consulta dados de preços de tapetes de um s
 ### 1. Clone o repositório
 
 ```bash
-git clone <url-do-repositorio>
+git clone <https://github.com/Vicentola/API-django>
 cd desafio_aladdin
 ```
 
